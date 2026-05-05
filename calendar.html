@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Member calendar — Illini Great Dane Club</title>
+  <meta name="description" content="Board, committee, and general meeting dates for Illini Great Dane Club members." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow">For members</p>
+        <h1>Club calendar</h1>
+        <p class="lede">
+          Month view: color-coded days for board, general, and committee meetings, plus specialty weekends and clusters (gold).
+          More show history and press are on <a href="events.html">Events</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="events-section">
+      <div class="wrap">
+        <div id="club-cal-root" class="club-cal-root" aria-live="polite">
+          <p class="calendar-loading">Loading calendar…</p>
+        </div>
+
+        <div class="calendar-reminder-callout">
+          <h3 class="events-subtitle calendar-reminder-title">Reminders &amp; email</h3>
+          <p>
+            This website is a simple static page — it cannot send automated reminder emails by itself. For members who are not tech-savvy, these options work well in practice:
+          </p>
+          <ul class="events-archive-list">
+            <li>
+              <strong>Google Calendar (or Apple Calendar).</strong> A secretary or president maintains one shared “Illini GDC” calendar with board / committee / general events, turns on default notifications (e.g. 1 day and 1 hour before), and shares a <em>subscribe</em> link so members add it to their phone. Reminders then come from the phone’s calendar app — no coding required.
+            </li>
+            <li>
+              <strong>Google Group or traditional listserv.</strong> Create a group for members (and optional separate groups for board or committees). Officers post meeting notices; many providers support digest or announcement-only modes. Automated “reminder” blasts are usually done with a simple recurring calendar invite to the group email, not by this website.
+            </li>
+            <li>
+              <strong>Mailchimp / Constant Contact (free tiers).</strong> Good if you want scheduled reminder emails without members joining a group — one person imports the member list and sends a monthly or per-meeting message.
+            </li>
+          </ul>
+          <p class="events-footnote">
+            <strong>Updating this calendar:</strong> Officers with GitHub access can edit <code>data/meetings.json</code> in the browser (see <code>data/README.md</code>). If you prefer, one person can keep the master schedule in Google Calendar only and copy dates here occasionally — both approaches are fine.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/site-config.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/calendar-page.js" defer></script>
+</body>
+</html>

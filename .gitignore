@@ -1,0 +1,4 @@
+.DS_Store
+
+# Local wget mirror of legacy illinigreatdaneclub.com (see legacy-site-mirror/README.md)
+legacy-site-mirror/wget-mirror/

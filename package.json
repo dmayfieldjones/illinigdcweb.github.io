@@ -1,0 +1,8 @@
+{
+  "name": "illinigdcweb.github.io",
+  "private": true,
+  "description": "Static Illini Great Dane Club site (GitHub Pages)",
+  "scripts": {
+    "dev": "python3 scripts/serve.py"
+  }
+}

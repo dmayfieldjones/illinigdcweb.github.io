@@ -1,0 +1,120 @@
+{
+  "_comment": "Board, committee, and general club meetings; \"shows\" = specialties & supported-entry weekends (see data/README.md). Edit in GitHub — site updates after commit. Use YYYY-MM-DD.",
+  "board": [
+    {
+      "date": "2026-04-10",
+      "time": "7:00 PM",
+      "where": "TBD — check club email",
+      "title": "Board meeting"
+    },
+    {
+      "date": "2026-05-15",
+      "time": "7:00 PM",
+      "where": "TBD — check club email",
+      "title": "Board meeting"
+    }
+  ],
+  "committee": [
+    {
+      "date": "2026-04-05",
+      "time": "2:00 PM",
+      "where": "Contact specialty chair",
+      "title": "Specialty committee"
+    }
+  ],
+  "general": [
+    {
+      "date": "2026-04-22",
+      "time": "7:30 PM",
+      "where": "TBD",
+      "title": "General membership meeting"
+    }
+  ],
+  "shows": [
+    {
+      "date": "2026-03-20",
+      "title": "Illini independent specialty (weekend, day 1)",
+      "where": "See premium / club email",
+      "link": "https://www.illinigreatdaneclub.com/files/2026_Results.pdf",
+      "linkLabel": "Catalog & results (legacy PDF)",
+      "note": "Weekend was Mar 20–22, 2026 — source: illinigreatdaneclub.com Upcoming Events."
+    },
+    {
+      "date": "2026-03-21",
+      "title": "Illini independent specialty (weekend, day 2)",
+      "where": "See premium / club email",
+      "link": "https://www.illinigreatdaneclub.com/files/2026_Results.pdf",
+      "linkLabel": "Catalog & results (legacy PDF)"
+    },
+    {
+      "date": "2026-03-22",
+      "title": "Illini independent specialty (weekend, day 3)",
+      "where": "See premium / club email",
+      "link": "https://www.illinigreatdaneclub.com/files/2026_Results.pdf",
+      "linkLabel": "Catalog & results (legacy PDF)"
+    },
+    {
+      "date": "2026-05-22",
+      "title": "Supported entries — Bloomington cluster (day 1)",
+      "where": "Bloomington, IL — majors building",
+      "link": "https://www.illinigreatdaneclub.com/UpcomingEvents.html",
+      "linkLabel": "Legacy club calendar"
+    },
+    {
+      "date": "2026-05-23",
+      "title": "Supported entries — Bloomington cluster (day 2)",
+      "where": "Bloomington, IL",
+      "link": "https://www.illinigreatdaneclub.com/UpcomingEvents.html",
+      "linkLabel": "Legacy club calendar"
+    },
+    {
+      "date": "2026-05-24",
+      "title": "Supported entries — Bloomington cluster (day 3)",
+      "where": "Bloomington, IL",
+      "link": "https://www.illinigreatdaneclub.com/UpcomingEvents.html",
+      "linkLabel": "Legacy club calendar"
+    },
+    {
+      "date": "2026-05-25",
+      "title": "Supported entries — Bloomington cluster (day 4)",
+      "where": "Bloomington, IL",
+      "link": "https://www.illinigreatdaneclub.com/UpcomingEvents.html",
+      "linkLabel": "Legacy club calendar"
+    },
+    {
+      "date": "2026-07-09",
+      "title": "FAST CAT — Summertime Fun Cluster",
+      "where": "Belvidere, IL area — see premium",
+      "link": "https://www.illinigreatdaneclub.com/UpcomingEvents.html",
+      "linkLabel": "Legacy club calendar"
+    },
+    {
+      "date": "2026-07-10",
+      "title": "FAST CAT — Summertime Fun Cluster (also designated specialty wknd opens)",
+      "where": "Belvidere, IL area",
+      "link": "https://www.illinigreatdaneclub.com/UpcomingEvents.html",
+      "linkLabel": "Legacy club calendar"
+    },
+    {
+      "date": "2026-07-10",
+      "title": "Illini designated specialties — Summertime Fun Cluster (day 1)",
+      "where": "Belvidere, IL — Summertime Fun Cluster",
+      "link": "https://www.illinigreatdaneclub.com/UpcomingEvents.html",
+      "linkLabel": "Legacy club calendar"
+    },
+    {
+      "date": "2026-07-11",
+      "title": "Illini designated specialties — Summertime Fun Cluster (day 2)",
+      "where": "Belvidere, IL",
+      "link": "https://www.illinigreatdaneclub.com/UpcomingEvents.html",
+      "linkLabel": "Legacy club calendar"
+    },
+    {
+      "date": "2026-07-12",
+      "title": "Illini designated specialties — Summertime Fun Cluster (day 3)",
+      "where": "Belvidere, IL",
+      "link": "https://www.illinigreatdaneclub.com/UpcomingEvents.html",
+      "linkLabel": "Legacy club calendar"
+    }
+  ]
+}

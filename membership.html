@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Membership — Illini Great Dane Club</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main>
+      <header class="page-header">
+        <h1>Membership</h1>
+        <p class="lede">
+          Application for membership — same fields as the board-approved PDF (revised 11/20/24). You may submit this
+          form online or download the PDF to print and mail.
+        </p>
+        <p class="lede membership-lede-follow">
+          A breed club is <strong>people</strong> — help when you need it, friendship around something you both care
+          about, and volunteers who keep meetings and specialties on the calendar. Whether you show or never plan to,
+          you're welcome here. Use the form or PDF below to apply; if you're unsure where you'd fit, ask and we'll talk
+          it through.
+        </p>
+        <p class="membership-support-note muted">
+          Prefer to help without joining? Learn how to
+          <a href="index.html#support">become a patron</a> (general fund, scholarship, March specialty, rescue &amp;
+          education) — online sign-up appears here when the board has published a link in site config.
+        </p>
+      </header>
+
+      <div class="membership-intro">
+        <p>
+          <a class="btn btn-primary" href="files/IlliniMembershipApplication.pdf">Download PDF application</a>
+        </p>
+        <p>
+          <a class="btn btn-ghost" href="files/2026-IGDC-Membership-Roster.pdf"
+            >2026 membership roster (PDF) <span aria-hidden="true">→</span></a
+          >
+        </p>
+        <p class="membership-support-note">
+          The roster lists officers, delegates, and members with contact information. It is meant for members; anyone
+          can download it from this public site, so confirm with the board before keeping the link live.
+        </p>
+      </div>
+
+      <div id="membership-thanks" class="form-success" hidden>
+        <p><strong>Thank you.</strong> Your application was sent. The membership chair will follow up by email.</p>
+      </div>
+
+      <div id="membership-email-notice" class="stub-note">
+        <strong>Online submission is not configured yet.</strong> Set <code>IGDC_MEMBERSHIP_EMAIL</code> in
+        <code>js/site-config.js</code> to the inbox that should receive applications (uses
+        <a href="https://formsubmit.co/" rel="noopener noreferrer">FormSubmit</a>). Until then, use the PDF above or
+        check back soon.
+      </div>
+
+      <form id="membership-application" class="membership-form" action="#" method="post" novalidate>
+        <input type="hidden" name="_subject" value="Illini GDC — Membership application (online)" />
+        <input type="hidden" id="membership-next" name="_next" value="" />
+        <input type="text" name="_gotcha" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+        <!-- PDF page 2 -->
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Applicant</legend>
+          <label class="form-field">
+            <span class="form-label">Name of applicant <span class="req">*</span></span>
+            <input type="text" name="name_of_applicant" required autocomplete="name" />
+          </label>
+          <label class="form-field">
+            <span class="form-label">Address <span class="req">*</span></span>
+            <textarea name="address" rows="3" required autocomplete="street-address"></textarea>
+          </label>
+          <div class="form-row form-row--2">
+            <label class="form-field">
+              <span class="form-label">Telephone (day) <span class="req">*</span></span>
+              <input type="tel" name="telephone_day" required autocomplete="tel" />
+            </label>
+            <label class="form-field">
+              <span class="form-label">Telephone (evening) <span class="req">*</span></span>
+              <input type="tel" name="telephone_evening" required autocomplete="tel-national" />
+            </label>
+          </div>
+          <label class="form-field">
+            <span class="form-label">Occupation <span class="req">*</span></span>
+            <input type="text" name="occupation" required autocomplete="organization-title" />
+          </label>
+          <div class="form-row form-row--2">
+            <label class="form-field">
+              <span class="form-label">E-mail address <span class="req">*</span></span>
+              <input type="email" name="email" required autocomplete="email" />
+            </label>
+            <label class="form-field">
+              <span class="form-label">Date of birth <span class="req">*</span></span>
+              <input type="text" name="date_of_birth" placeholder="MM/DD/YYYY" required autocomplete="bday" />
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Type of membership</legend>
+          <p class="form-hint muted">For definitions, see club By-Laws.</p>
+          <div class="form-row form-row--radio form-row--stacked">
+            <label class="form-radio">
+              <input type="radio" name="type_of_membership" value="Regular membership ($15.00 per year)" required />
+              <span>Regular membership ($15.00 per year)</span>
+            </label>
+            <label class="form-radio">
+              <input type="radio" name="type_of_membership" value="Associate membership ($15.00 per year)" />
+              <span>Associate membership ($15.00 per year)</span>
+            </label>
+            <label class="form-radio">
+              <input type="radio" name="type_of_membership" value="Junior membership (FREE)" />
+              <span>Junior membership (FREE)</span>
+            </label>
+          </div>
+          <label class="form-check form-check--block form-check--spaced">
+            <input type="checkbox" name="acknowledge_one_time_initiation_fee_10" value="yes" required />
+            <span
+              >I understand there is a one-time initiation fee of $10.00 due at time of application (as stated on the
+              printed application).</span
+            >
+          </label>
+        </fieldset>
+
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Sponsors</legend>
+          <p class="form-hint muted">
+            By-Laws require two sponsors who are members in good standing. Enter each sponsor’s name below
+            (as it should appear on the application). Sponsors do not sign this online form — they sign the printed PDF or
+            other paperwork the membership chair uses for sponsorship. The chair will connect these names to those
+            signatures offline.
+          </p>
+          <div class="form-row form-row--2">
+            <label class="form-field">
+              <span class="form-label">Sponsor 1 — full name <span class="req">*</span></span>
+              <input type="text" name="sponsor_1_name" required autocomplete="off" />
+            </label>
+            <label class="form-field">
+              <span class="form-label">Sponsor 2 — full name <span class="req">*</span></span>
+              <input type="text" name="sponsor_2_name" required autocomplete="off" />
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- PDF page 3 -->
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Meeting attendance</legend>
+          <p class="form-hint muted">
+            Illini requires that you attend two meetings within the six (6) month period prior to submitting this
+            application. List the dates below. <strong>This applies to Regular membership only.</strong>
+          </p>
+          <div class="form-row form-row--2">
+            <label class="form-field">
+              <span class="form-label">First meeting (date)</span>
+              <input type="text" name="first_meeting_date" />
+            </label>
+            <label class="form-field">
+              <span class="form-label">Second meeting (date)</span>
+              <input type="text" name="second_meeting_date" />
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Club work</legend>
+          <label class="form-field">
+            <span class="form-label">In regards to club work, my interests might be:</span>
+            <textarea name="club_work_interests" rows="5"></textarea>
+          </label>
+          <p class="form-label form-label--spaced">Might you be interested in serving on any committees in the future?</p>
+          <div class="form-row form-row--radio">
+            <label class="form-radio">
+              <input type="radio" name="interested_in_committees_future" value="Yes" />
+              <span>Yes</span>
+            </label>
+            <label class="form-radio">
+              <input type="radio" name="interested_in_committees_future" value="No" />
+              <span>No</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Standing committees (check any you might help with)</legend>
+          <p class="form-hint muted">Standing committees — members are always needed.</p>
+          <div class="form-checkgrid form-checkgrid--committees">
+            <label class="form-check"><input type="checkbox" name="committee" value="Obedience" /> Obedience</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Conformation" /> Conformation</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Fast Cat Rally" /> Fast Cat Rally</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Special Events" /> Special Events</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Rescue" /> Rescue</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Awards Brags/Gripes" /> Awards Brags/Gripes</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Show Chair" /> Show Chair</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Sanctioned Match Chair" /> Sanctioned Match Chair</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Cards & Flowers" /> Cards &amp; Flowers</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Historian/Librarian" /> Historian/Librarian</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Membership" /> Membership</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Education" /> Education</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Judges Selection" /> Judges Selection</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Parliamentarian" /> Parliamentarian</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Ways & Means" /> Ways &amp; Means</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Facebook" /> Facebook</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Website" /> Website</label>
+            <label class="form-check"><input type="checkbox" name="committee" value="Publicity, Social Media" /> Publicity, Social Media</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Questions</legend>
+          <label class="form-field">
+            <span class="form-label">Why do you want to join Illini Great Dane Club? <span class="req">*</span></span>
+            <textarea name="why_join_illini" rows="4" required></textarea>
+          </label>
+          <label class="form-field">
+            <span class="form-label">How will Illini benefit from your membership? <span class="req">*</span></span>
+            <textarea name="how_will_illini_benefit" rows="4" required></textarea>
+          </label>
+          <label class="form-field">
+            <span class="form-label">How long have you been “in dogs”? <span class="req">*</span></span>
+            <textarea name="how_long_in_dogs" rows="2" required></textarea>
+          </label>
+        </fieldset>
+
+        <!-- PDF page 4 -->
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Your dogs</legend>
+          <label class="form-field">
+            <span class="form-label">What color dogs do you own/breed? <span class="req">*</span></span>
+            <textarea name="what_color_dogs_own_breed" rows="2" required></textarea>
+          </label>
+          <label class="form-field">
+            <span class="form-label">Do you exhibit (conformation, companion, performance)? <span class="req">*</span></span>
+            <textarea name="do_you_exhibit" rows="2" required></textarea>
+          </label>
+          <label class="form-field">
+            <span class="form-label">Do you breed or are you planning to breed a litter? <span class="req">*</span></span>
+            <textarea name="breed_or_planning_litter" rows="2" required></textarea>
+          </label>
+          <label class="form-field">
+            <span class="form-label">If yes, how many litters per year?</span>
+            <input type="text" name="litters_per_year_if_yes" />
+          </label>
+        </fieldset>
+
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Current and past club memberships and experience</legend>
+          <label class="form-field">
+            <span class="form-label">(Use space below for clubs, offices held, etc.)</span>
+            <textarea name="current_past_club_memberships_experience" rows="6"></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Agreement and signature</legend>
+          <label class="form-check form-check--block">
+            <input type="checkbox" name="agree_constitution_bylaws_gdca_ethics" value="yes" required />
+            <span
+              >I agree to abide by the Illini Great Dane Club Constitution and By-Laws, and the
+              <a href="https://gdca.org/breeders/code-of-ethics/" target="_blank" rel="noopener noreferrer"
+                >Great Dane Club of America Code of Ethics</a
+              >.</span
+            >
+          </label>
+          <p class="form-hint muted">
+            The Illini Constitution and By-Laws are not linked on this site yet. When the board publishes current
+            versions for the web, we will add links here (and in <code>files/</code> if they are PDFs). Until then, use
+            the printed application packet or ask the membership chair for the full text.
+          </p>
+          <div class="form-row form-row--2 form-row--spaced">
+            <label class="form-field">
+              <span class="form-label">Signature of applicant (type full name) <span class="req">*</span></span>
+              <input type="text" name="signature_of_applicant" required />
+            </label>
+            <label class="form-field">
+              <span class="form-label">Date <span class="req">*</span></span>
+              <input type="text" name="applicant_signature_date" placeholder="MM/DD/YYYY" required />
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" disabled>Submit application</button>
+        </div>
+      </form>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="js/site-config.js"></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/membership-form.js" defer></script>
+    <script>
+      if (new URLSearchParams(location.search).get('sent') === '1') {
+        var t = document.getElementById('membership-thanks')
+        if (t) t.hidden = false
+      }
+    </script>
+  </body>
+</html>
